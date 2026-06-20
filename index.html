@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamLine | YouTube to MP3 Converter</title>
+    <meta name="description"
+        content="Download and convert YouTube videos to high-quality MP3 format quickly and beautifully.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-bolt-lightning text-gradient"></i>
+                <h1 class="text-gradient">JING JANG Downloader</h1>
+            </div>
+            <p class="subtitle">Convert any YouTube video to MP3 instantly.</p>
+        </header>
+
+        <section class="converter-card glass-panel">
+            <form id="converter-form">
+                <div class="input-group">
+                    <i class="fa-brands fa-youtube input-icon"></i>
+                    <input type="url" id="youtube-url" placeholder="Paste YouTube link here..." required
+                        autocomplete="off" pattern="^(https?\:\/\/)?(www\.youtube\.com|youtu\.be)\/.+$"
+                        title="Please enter a valid YouTube URL" />
+                    <button type="submit" id="submit-btn" class="btn primary-btn">
+                        <span>Convert</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div id="error-message" class="error-text hidden"></div>
+            </form>
+
+            <div id="status-container" class="status-container hidden">
+                <div class="video-info glass-panel-inner hidden" id="video-info">
+                    <div class="thumbnail-placeholder" id="thumbnail-preview">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <div class="video-details">
+                        <h3 id="video-title">Analyzing Video...</h3>
+                        <p id="video-duration">--:--</p>
+                    </div>
+                </div>
+
+                <div class="progress-area" id="progress-area">
+                    <div class="progress-labels">
+                        <span id="progress-text" class="status-text">Starting up...</span>
+                        <span id="progress-percentage">0%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="result-actions hidden" id="result-actions">
+                    <button class="btn success-btn" id="download-btn">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        Download MP3 (320kbps)
+                    </button>
+                    <button class="btn secondary-btn" id="convert-another-btn">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        Convert Another
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3>Lightning Fast</h3>
+                <p>Cloud-powered conversion ensures your MP3 is ready in seconds.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-headphones"></i></div>
+                <h3>High Quality</h3>
+                <p>Extract crystal clear 320kbps audio from any video source.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Secure & Safe</h3>
+                <p>No sketchy popups, ads, or redirects. Pure download experience.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
